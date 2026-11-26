@@ -1,0 +1,18 @@
+DIOSCOVITE LANDING PAGE - HOW TO USE
+
+Keep ALL these files together in this same folder. Do not rename them.
+
+  index.html                    - the landing page (use this one on your website)
+  dioscovite-landing-page.html  - the same page, same content
+  testimony.mp4                 - the video review
+  testimony-poster.jpg          - picture shown before the video plays
+
+TO VIEW ON A COMPUTER:
+  1. Unzip (extract) this folder first. Do not open the page from inside the zip.
+  2. Double-click index.html.
+
+TO PUT ON YOUR WEBSITE:
+  Upload all the files into the same folder on your hosting.
+  index.html opens automatically when people visit your website address.
+
+On iPhone "Low Power Mode", the video will not play by itself; visitors just tap play.
