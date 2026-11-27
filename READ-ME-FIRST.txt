@@ -1,18 +1,25 @@
-DIOSCOVITE LANDING PAGE - HOW TO USE
+DIOSCOVITE WEBSITE - TRUSTED HERBAL SOLUTIONS
 
-Keep ALL these files together in this same folder. Do not rename them.
+Upload EVERYTHING in this folder (all .html files and the "assets" folder) to your hosting,
+keeping the same folder structure. Do not rename files.
 
-  index.html                    - the landing page (use this one on your website)
-  dioscovite-landing-page.html  - the same page, same content
-  testimony.mp4                 - the video review
-  testimony-poster.jpg          - picture shown before the video plays
+  index.html        Home page (opens first)
+  about.html        About Dioscovite
+  how-to-use.html   Dosage and tips
+  reviews.html      Video and reviews
+  faq.html          Questions and answers
+  contact.html      Contact details and WhatsApp form
+  privacy.html      Privacy Policy (needed for Meta ads)
+  404.html          "Page not found" page
+  assets/           Pictures, video, style and script
 
-TO VIEW ON A COMPUTER:
-  1. Unzip (extract) this folder first. Do not open the page from inside the zip.
-  2. Double-click index.html.
+META PIXEL
+  1. Open assets/site.js in a text editor (Notepad is fine).
+  2. Near the top, find:   var META_PIXEL_ID = '';
+  3. Put your Pixel ID between the quotes, e.g.  var META_PIXEL_ID = '123456789012345';
+  4. Save and upload site.js again.
+  The Pixel works on every page. It tracks PageView, "Contact" when someone taps a
+  WhatsApp or call button, and "Lead" when someone sends the contact form.
+  Visitors see a cookie notice and the Pixel runs only if they accept.
 
-TO PUT ON YOUR WEBSITE:
-  Upload all the files into the same folder on your hosting.
-  index.html opens automatically when people visit your website address.
-
-On iPhone "Low Power Mode", the video will not play by itself; visitors just tap play.
+TO VIEW ON A COMPUTER: unzip first, then double-click index.html.
